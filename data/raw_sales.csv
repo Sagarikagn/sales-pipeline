@@ -1,0 +1,11 @@
+order_id,product,category,quantity,unit_price,region,sale_date
+1001,Laptop,Electronics,2,75000,north,2024-01-05
+1002,Desk,Furniture,1,12000,south,2024-01-06
+1003,Phone,Electronics,,45000,east,2024-01-07
+1004,Chair,Furniture,4,8000,north,2024-01-08
+1005,Tablet,Electronics,3,32000,
+1006,Monitor,Electronics,2,18000,east,2024-01-10
+1007,Bookshelf,Furniture,abc,9500,south,2024-01-11
+1008,Keyboard,Electronics,5,,east,2024-01-12
+1009,Lamp,Furniture,2,3500,north,2024-01-13
+1010,Headphones,Electronics,3,12000,west,

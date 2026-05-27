@@ -1,0 +1,4 @@
+order_id,product,category,quantity,unit_price,region,sale_date
+1003,Phone,Electronics,,45000.0,east,2024-01-07
+1007,Bookshelf,Furniture,abc,9500.0,south,2024-01-11
+1008,Keyboard,Electronics,5,,east,2024-01-12

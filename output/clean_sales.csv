@@ -1,0 +1,8 @@
+order_id,product,category,quantity,unit_price,region,sale_date,revenue,price_tier
+1001,Laptop,electronics,2,75000.0,north,2024-01-05,150000.0,premium
+1002,Desk,furniture,1,12000.0,south,2024-01-06,12000.0,standard
+1004,Chair,furniture,4,8000.0,north,2024-01-08,32000.0,standard
+1005,Tablet,electronics,3,32000.0,unknown,,96000.0,premium
+1006,Monitor,electronics,2,18000.0,east,2024-01-10,36000.0,standard
+1009,Lamp,furniture,2,3500.0,north,2024-01-13,7000.0,standard
+1010,Headphones,electronics,3,12000.0,west,,36000.0,standard
